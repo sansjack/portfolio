@@ -13,6 +13,7 @@
 		"lint": "prettier --check . && eslint .",
 		"lint:fix": "eslint . --fix",
 		"format": "prettier --write .",
+		"og-image": "bun scripts/generate-og-image.ts",
 		"format:check": "prettier --check .",
 		"fix": "prettier --write . && eslint . --fix",
 		"verify": "bun run check && bun run lint && bun run build"
