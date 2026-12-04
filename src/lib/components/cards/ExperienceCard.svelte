@@ -13,7 +13,7 @@
 	const olderRoles = $derived(roles.slice(RECENT_ROLE_COUNT));
 </script>
 
-<div class="h-full card-surface">
+<div class="flex h-full flex-col card-surface">
 	<div class="mb-4 flex items-baseline justify-between gap-4">
 		<h2 class="text-2xl text-foreground">Experience</h2>
 		<button
@@ -25,7 +25,11 @@
 		</button>
 	</div>
 	{#key experience.opened}
-		<ol class="flex flex-col">
+		<ol
+			class="flex min-h-0 flex-1 flex-col overscroll-contain {experience.showOlder
+				? 'overflow-y-auto'
+				: 'overflow-hidden'}"
+		>
 			{#each recentRoles as role, index (role.company)}
 				<RoleRow {role} {index} animationDelayMs={index * ROW_STAGGER_MS} />
 			{/each}
