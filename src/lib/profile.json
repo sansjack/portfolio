@@ -37,9 +37,16 @@
 	],
 	"experience": [
 		{
+			"company": "Life Services Group",
+			"role": "Software Engineer",
+			"period": "Nov 2026 - Current",
+			"url": "https://www.lifeservicesgroup.com",
+			"logo": "images/companies/life-services-group.webp"
+		},
+		{
 			"company": "The Insights Company",
 			"role": "Backend Engineer",
-			"period": "May 2025 - Current",
+			"period": "May 2025 - Nov 2026",
 			"url": "https://insightscompany.io",
 			"logo": "images/companies/insightscompany.webp"
 		},
